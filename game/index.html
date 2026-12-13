@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlit Tackle — Lantern Lake</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="lake" width="1280" height="720" aria-label="Moonlit Tackle fishing game"></canvas>
+
+  <header id="hud" aria-live="polite">
+    <div class="brand"><span class="moon">☾</span> Moonlit Tackle <small>Lantern Lake</small></div>
+    <div class="pill" id="hud-day">Day 1 · 3:00</div>
+    <div class="pill" id="hud-weather">☀ Clear</div>
+    <div class="pill gold" id="hud-coins">◉ 0</div>
+    <div class="pill" id="hud-catch">🐟 0 caught</div>
+    <div class="pill combo" id="hud-combo">Combo ×1</div>
+    <div class="pill" id="hud-rod">Rod Lv.1</div>
+  </header>
+
+  <div id="prompt"></div>
+  <div id="toast"></div>
+
+  <section id="panel" class="hidden" role="dialog" aria-modal="false"></section>
+
+  <footer id="bar">
+    <span><b>Mouse / ← →</b> aim</span>
+    <span><b>Hold &amp; release Space / Click</b> cast</span>
+    <span><b>Space</b> hook on <b>!</b></span>
+    <span><b>Hold</b> reel · <b>release</b> on surges</span>
+    <span><b>B</b> shop &amp; log</span>
+    <span><b>H</b> help</span>
+    <span><b>P</b> pause</span>
+    <span><b>M</b> sound</span>
+    <button id="btn-shop" type="button">Shop &amp; Log (B)</button>
+    <button id="btn-help" type="button">Help (H)</button>
+  </footer>
+</main>
+<script src="src/game.js"></script>
+</body>
+</html>
